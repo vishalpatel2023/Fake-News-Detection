@@ -14,14 +14,14 @@ This project provides a lightweight, modular ML pipeline that:
 - Exposes a Flask backend endpoint to serve the best-performing model
 - Provides a clean, responsive HTML/CSS/JavaScript frontend for instant predictions
 
-## ✨ Features
+## Features
 
 - **Notebook-driven ML**: EDA, text preprocessing, modeling, and evaluation in organized Jupyter notebooks
 - **NLP Techniques**: Custom text cleaning, stopword removal, lemmatization, and TF-IDF vectorization
 - **API Backend**: Single-endpoint Flask service (`/api/predict`) handling POST requests for real vs. fake inference
 - **Interactive UI**: A modern glassmorphism web interface with animated confidence bars
 
-## 📊 Datasets
+## Datasets
 
 This project uses the **Fake and Real News Dataset** from Kaggle.
 
@@ -32,7 +32,7 @@ You will need to download the raw CSV files to run the training notebooks from s
 
 ---
 
-## 🚀 Installation & Setup
+## Installation & Setup
 
 ### 1. Clone the repository
 
@@ -65,7 +65,7 @@ venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
-## 💻 How to Use
+## How to Use
 
 ### Phase 1: Data Preparation & Model Training (Optional)
 
@@ -95,7 +95,7 @@ Keep the terminal running, then open the `frontend/` folder and launch `index.ht
 
 Paste an article, click **Analyze**, and view the prediction result.
 
-## 📁 Folder Structure
+## Folder Structure
 
 ```text
 Fake-News-Detection/
@@ -127,15 +127,3 @@ Fake-News-Detection/
 ├── README.md                # Project documentation
 └── requirements.txt         # Python dependencies
 ```
-
-## 👥 Contributors
-
-This project was developed collaboratively by the following team members:
-
-- **Vishal Patel** (Reg. No. 20233314) — Team Leader
-- **Virajsingh Mohansingh Rajput** (Reg. No. 20233360)
-- **Vilhekar Sojwal Awdhut** (Reg. No. 20233359)
-- **Shib Chandan Mistry** (Reg. No. 20233263)
-- **Varun Kumar** (Reg. No. 20233581)
-
-🙏 Special thanks to each team member for their valuable contribution in successfully completing this project.
